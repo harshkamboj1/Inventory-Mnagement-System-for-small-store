@@ -1,0 +1,1 @@
+# Inventory-Mnagement-System-for-small-store
